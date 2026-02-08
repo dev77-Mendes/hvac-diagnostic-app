@@ -1,0 +1,8 @@
+{
+  "name": "HVAC Pro Diagnostic AI",
+  "description": "Uma ferramenta de diagnóstico profissional para técnicos de HVAC, com IA avançada para identificar códigos de erro, fornecer passos de correção, requisitos de ferramentas e suporte visual contextualizado via câmera e chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
